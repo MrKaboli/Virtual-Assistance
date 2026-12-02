@@ -197,11 +197,11 @@ def my_assistance():
             continue
 
         elif 'joke' in my_request:
-            speak(pyjokes.get_jokes())
+            speak(pyjokes.get_joke())
 
         elif 'stock price' in my_request:
             share = my_request.split()[-2].strip()
-            portfolio = {'apple': 'APPL',
+            portfolio = {'apple': 'AAPL',
                          'google': 'GOOGL',
                          'amazon': 'AMZN'}
 

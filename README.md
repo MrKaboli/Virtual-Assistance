@@ -18,7 +18,7 @@ A voice-activated Python personal assistant that listens to spoken commands via 
 | **"Search Wikipedia for [topic]"** | Reads a one-sentence Wikipedia summary for the topic |
 | **"Search internet for [query]"** | Runs a Google search for your query |
 | **"Play [song/video]"** | Plays the requested media on YouTube |
-| **"Joke"** | Tells random programming jokes |
+| **"Joke"** | Tells a random programming joke |
 | **"What is the [Apple/Google/Amazon] stock price"** | Fetches and speaks the current market price |
 | **"Goodbye"** | Ends the session and closes the assistant |
 
@@ -37,7 +37,7 @@ A voice-activated Python personal assistant that listens to spoken commands via 
 
 2. **Install required libraries:**
    ```bash
-   pip install pyttsx3 SpeechRecognition pywhatkit yfinance pyjokes wikipedia pyaudio
+   pip install -r requirements.txt
    ```
    *(Note: On macOS, if `pyaudio` fails to install, run `brew install portaudio` first and then `pip install pyaudio`.)*
 
